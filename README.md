@@ -32,4 +32,4 @@ This project demonstrates scalable infrastructure management by separating Pytho
 * **Separation of Concerns:** The script dynamically reads network commands from the `configs/` directory, allowing for easy updates to network parameters without modifying the core Python code.
 
 ## Video Demonstration
-*[Video presentation link will be added here]*
+https://www.linkedin.com/feed/update/urn:li:activity:7520031006200995840/
