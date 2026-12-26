@@ -23,8 +23,6 @@ This project demonstrates scalable infrastructure management by separating Pytho
 
 ## Repository Structure
 * `ConfigureNetwork.py`: The main OOP automation script containing the execution logic.
-* `configs/`: Directory containing modular text files for device-specific configurations.
-* `Documentation/`: Additional project documentation and device notes.
 * `Topology.jpg`: Visual representation of the network architecture.
 
 ## Deployment Notes
