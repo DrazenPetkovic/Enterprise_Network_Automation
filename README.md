@@ -32,6 +32,3 @@ Device configuration files are not included. See the video for a full run.
 ## Deployment Notes
 * **Spanning Tree Protocol (STP) Convergence:** PortFast is not explicitly configured on edge ports in this specific lab. After booting the full GNS3 topology, it is highly recommended to wait at least one minute for STP to converge before executing the Python script.
 * **Separation of Concerns:** The script reads device settings from external text files, so network parameters can change without editing the Python code.
-
-## Video Demonstration
-https://www.linkedin.com/feed/update/urn:li:activity:7520031006200995840/

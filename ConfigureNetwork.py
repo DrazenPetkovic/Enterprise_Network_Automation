@@ -1,15 +1,11 @@
 from netmiko import ConnectHandler
 import getpass
 
-# Note: The entire project was developed in this file in VS Code, but the debugging process was
-# performed directly on the Automation container within GNS3. If you spot an error in this code,
-# it has likely been resolved in the Automation container, but I may have forgotten to update it
-# in this specific file.
-
 class ConfigureNetwork:
 
     def __init__(self, device_type, host, username, password):
         self.device = {"device_type": device_type, "host": host, "username": username, "password": password}
+        self.connection = None
         self.connect_to_device()
 
     def connect_to_device(self):
@@ -581,6 +577,10 @@ if __name__ == "__main__":
     for device in devices_list:
         device_ip = device['host']
         config_net = ConfigureNetwork(**device)
+        # If SSH failed, skip this device and continue with the next one
+        if config_net.connection is None:
+            print(f"Skipping {device_ip}: no SSH connection")
+            continue
         if device_ip in device_orchestrator:
             tasks = device_orchestrator[device_ip]
             print(f"Configuring device #####{device_ip}#####")
