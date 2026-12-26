@@ -1,4 +1,5 @@
 # Enterprise Network Automation with Python & Netmiko
+**[Watch the full run and code walkthrough](https://www.linkedin.com/feed/update/urn:li:activity:7520031006200995840/)**
 
 ![Network Topology](Topology.JPG)
 
@@ -22,12 +23,15 @@ This project demonstrates scalable infrastructure management by separating Pytho
 * EtherChannel and 802.1Q Trunking
 
 ## Repository Structure
-* `ConfigureNetwork.py`: The main OOP automation script containing the execution logic.
-* `Topology.jpg`: Visual representation of the network architecture.
+* `ConfigureNetwork.py`: Main automation script.
+* `Documentation.docx`: Step-by-step explanation of how the script works.
+* `Topology.JPG`: Network topology.
+
+Device configuration files are not included. See the video for a full run.
 
 ## Deployment Notes
 * **Spanning Tree Protocol (STP) Convergence:** PortFast is not explicitly configured on edge ports in this specific lab. After booting the full GNS3 topology, it is highly recommended to wait at least one minute for STP to converge before executing the Python script.
-* **Separation of Concerns:** The script dynamically reads network commands from the `configs/` directory, allowing for easy updates to network parameters without modifying the core Python code.
+* **Separation of Concerns:** The script reads device settings from external text files, so network parameters can change without editing the Python code.
 
 ## Video Demonstration
 https://www.linkedin.com/feed/update/urn:li:activity:7520031006200995840/
